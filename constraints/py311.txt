@@ -52,7 +52,7 @@ psycopg-binary==3.3.3
 pyarrow==19.0.1
 pydantic==2.13.3
 pydantic-core==2.46.3
-pydantic-settings==2.14.0
+pydantic-settings==2.14.2
 Pygments==2.20.0
 pyluach==2.3.0
 pytest==8.4.2
