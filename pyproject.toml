@@ -23,7 +23,7 @@ dependencies = [
     "redis>=5.0,<6",
     # Config / validation (IO boundary only)
     "pydantic>=2.6,<3",
-    "pydantic-settings>=2.2,<3",
+    "pydantic-settings>=2.14.2,<3",
     # Async / scheduling
     "anyio>=4.3,<4.13",
     # Observability
