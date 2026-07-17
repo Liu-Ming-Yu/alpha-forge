@@ -69,7 +69,7 @@ ml = ["xgboost>=3,<4", "scikit-learn>=1.4,<3"]
 #   pip install torch --index-url https://download.pytorch.org/whl/cu128
 # This is a documented manual step (same spirit as the broker/ibapi extra); the
 # pin here only guarantees the CPU build resolves from PyPI.
-dl = ["torch>=2.2,<3"]
+dl = ["torch>=2.13.0,<3"]
 
 observability = ["sentry-sdk>=2,<3"]
 
